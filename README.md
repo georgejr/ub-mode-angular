@@ -1,4 +1,4 @@
-# UB Mode — Pragmatic Engineering
+# UB Mode - Pragmatic Engineering
 
 A pragmatic extension of [Robert C. Martin's ub-mode](https://github.com/unclebob/ub-mode) for AI-assisted software engineering, with risk-based verification, modern Angular and TypeScript practices, and safeguards for long-lived enterprise applications.
 
@@ -30,7 +30,7 @@ The skill is a single [`SKILL.md`](./SKILL.md) file. No additional tools are req
 
 Install it globally to use it across your local Claude Code projects, or install it in a repository to share it with your team.
 
-### Option 1 — Global installation
+### Option 1 - Global installation
 
 Download or clone this repository, then run the following commands from its root.
 
@@ -58,7 +58,7 @@ The resulting structure should be:
         └── SKILL.md
 ```
 
-### Option 2 — Project-level installation
+### Option 2 - Project-level installation
 
 Copy `SKILL.md` into the following path in your application repository:
 
